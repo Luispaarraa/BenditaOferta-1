@@ -1,16 +1,18 @@
 // Configuración de Firebase
 // Reemplaza los valores con los de tu proyecto en https://console.firebase.google.com
-
+    
 const firebaseConfig = {
 
     
-    apiKey: "TU_API_KEY",
-    authDomain: "tu-proyecto.firebaseapp.com",
-    projectId: "310704",
-    storageBucket: "tu-proyecto.appspot.com",
-    messagingSenderId: "123456789",
-    appId: "1:123456789:web:abcdef"
+    apiKey: "AIzaSyDR3y0n302QwFrO5O78Asjt0z7KNaFMB30",
+    authDomain: "benditaoferta2.firebaseapp.com",
+    projectId: "benditaoferta2",
+    storageBucket: "benditaoferta2.firebasestorage.app",
+    messagingSenderId: "673869502703",
+    appId: "1:673869502703:web:a99d57033809f2131b631a",
+    measurementId: "G-Z7JQGMLZ8S"
 };
+
 
 // Inicializar Firebase
 const app = firebase.initializeApp(firebaseConfig);
