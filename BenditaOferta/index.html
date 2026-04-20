@@ -8,12 +8,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+
+    <!-- Firebase SDKs -->
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <!-- ✅ NUEVO: SDK de autenticación -->
     <script src="firebase-config.js"></script>
+
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏷️</text></svg>">
 </head>
 <body>
+    <!-- Ticker animado -->
+    <div class="ticker">
+        <span class="ticker-inner">🏷️ BENDITA OFERTA &nbsp;&nbsp;·&nbsp;&nbsp; Las mejores ofertas de OXXO, 7-Eleven, Soriana, Walmart y más &nbsp;&nbsp;·&nbsp;&nbsp; ¡Comparte y ahorra! &nbsp;&nbsp;·&nbsp;&nbsp; 🔥 OFERTAS EN TIEMPO REAL &nbsp;&nbsp;·&nbsp;&nbsp; 💰 AHORRA HASTA 70% &nbsp;&nbsp;·&nbsp;&nbsp; 🛒 TIENDAS DE CONVENIENCIA MX &nbsp;&nbsp;·&nbsp;&nbsp; 🏷️ BENDITA OFERTA &nbsp;&nbsp;·&nbsp;&nbsp; Las mejores ofertas de OXXO, 7-Eleven, Soriana, Walmart y más &nbsp;&nbsp;·&nbsp;&nbsp; ¡Comparte y ahorra! &nbsp;&nbsp;·&nbsp;&nbsp; 🔥 OFERTAS EN TIEMPO REAL &nbsp;&nbsp;·&nbsp;&nbsp; 💰 AHORRA HASTA 70% &nbsp;&nbsp;·&nbsp;&nbsp; 🛒 TIENDAS DE CONVENIENCIA MX</span>
+    </div>
     <header class="header">
         <div class="header-content">
             <div class="logo">
@@ -27,6 +35,7 @@
                 </svg>
                 <input type="text" id="searchInput" class="search-input" placeholder="Buscar ofertas...">
             </div>
+            </div>
             <button class="btn-new-post" id="btnNewPost">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M12 5v14M5 12h14"></path>
@@ -34,7 +43,6 @@
                 Nueva Oferta
             </button>
         </div>
-        <meta name="theme-color" content="#00FF88">
     </header>
 
     <main class="main-container">
@@ -88,6 +96,7 @@
         </section>
     </main>
 
+    <!-- Modal Nueva Oferta -->
     <div class="modal-overlay" id="modalOverlay">
         <div class="modal">
             <div class="modal-header">
@@ -174,8 +183,5 @@
     </div>
 
     <script src="app.js"></script>
-    <footer style="text-align:center; padding:20px; color:#666;">
-        © 2026 Bendita Oferta
-    </footer>
 </body>
 </html>

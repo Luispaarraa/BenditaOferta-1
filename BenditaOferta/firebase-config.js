@@ -16,3 +16,4 @@ if (!firebase.apps.length) {
 const db = firebase.firestore();
 
 const postsRef = db.collection('posts');
+const auth = firebase.auth(app);
